@@ -1,0 +1,28 @@
+aid: karmajyotisha-com
+name: Karma Jyotisha
+description: 'Karma Jyotisha is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/karmajyotisha-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://karmajyotisha.com
+- type: Documentation
+  url: https://karmajyotisha.com/mcp-and-api-for-vedic-astrology/docs/
+x-submission-notes: OpenAPI 3.1 https://karmajyotisha.com/api/v1/openapi.json; MCP https://karmajyotisha.com/mcp;
+  llms https://karmajyotisha.com/llms.txt; keys https://karmajyotisha.com/account/api
+x-submission-probe: 2026-12-24 docs 200; openapi 200, 33 ops; llms.txt 200; invented path 404
